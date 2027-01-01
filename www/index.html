@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class 10 Science — Book-Back MCQ Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">10</span>
+      <div>
+        <strong>Science MCQ Lab</strong>
+        <small>Samacheer Kalvi · Tamil Nadu State Board</small>
+      </div>
+    </div>
+    <a class="header-link" href="#chapters">Chapters</a>
+  </header>
+
+  <main id="app">
+    <section id="home" class="view active">
+      <section class="hero">
+        <p class="eyebrow">Class 10 · English Medium · Book-Back Practice</p>
+        <h1>All 23 chapters. <span>One clean practice page.</span></h1>
+        <p class="hero-copy">
+          Actual book-back multiple-choice questions collected chapter-wise.
+          Select a chapter, answer every question on one page, submit once, and review your score.
+        </p>
+        <div class="hero-stats">
+          <div><strong>23</strong><span>chapters</span></div>
+          <div><strong>222</strong><span>book-back MCQs</span></div>
+          <div><strong>1</strong><span>submit per chapter</span></div>
+        </div>
+      </section>
+
+      <section id="chapters" class="chapter-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Choose a chapter</p>
+            <h2>Start practising</h2>
+          </div>
+          <p class="section-note">All questions from the selected chapter appear together.</p>
+        </div>
+        <div id="chapterGrid" class="chapter-grid"></div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Source: Samacheer Kalvi Guide “Text Book Back Questions and Answers” pages.
+          Page numbers are not printed on the online source and are not invented here.
+        </p>
+        <p>Built for revision. Always cross-check with your printed textbook.</p>
+      </footer>
+    </section>
+
+    <section id="practice" class="view">
+      <div class="practice-topbar">
+        <button id="backTop" class="ghost-btn" type="button">← Back to Chapters</button>
+        <div class="practice-title-wrap">
+          <p id="practiceEyebrow" class="eyebrow"></p>
+          <h2 id="practiceTitle"></h2>
+          <p id="practiceMeta" class="practice-meta"></p>
+        </div>
+      </div>
+
+      <div class="progress-panel">
+        <div class="progress-copy">
+          <span id="progressLabel">Answered 0 of 0</span>
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+      </div>
+
+      <form id="quizForm" class="quiz-form" novalidate></form>
+
+      <div id="result" class="result-panel hidden" aria-live="polite"></div>
+
+      <div class="practice-actions">
+        <button id="submitBtn" class="primary-btn" type="button">Submit Answers</button>
+        <button id="backBottom" class="ghost-btn" type="button">← Back to Chapters</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

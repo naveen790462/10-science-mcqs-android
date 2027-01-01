@@ -1,0 +1,12 @@
+# Node.js dependencies
+node_modules/
+
+# Gradle files
+.gradle/
+android/.gradle/
+
+# Local Android configuration
+android/local.properties
+
+# Log files
+*.log
